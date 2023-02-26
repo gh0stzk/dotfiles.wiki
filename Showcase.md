@@ -64,3 +64,6 @@
 |---|---|
 
 <img src="https://user-images.githubusercontent.com/67278339/221429205-64f82940-f641-425a-be76-7d49c4596847.png" alt="Fetch">
+
+![nvim](https://user-images.githubusercontent.com/67278339/221430203-23308e84-c974-4481-8c17-9aab53b37766.gif)
+

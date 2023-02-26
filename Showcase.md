@@ -3,7 +3,7 @@
 |<img src="https://user-images.githubusercontent.com/67278339/221426400-6029bdd7-f183-4860-9ade-a5fe35d2251a.png" alt="Themes bspwm" align="center" width="400px">|
 |---|
 
-### 🌸Emilia:
+### 🌸Emilia
 
 |<img src="https://user-images.githubusercontent.com/67278339/221425369-13143094-17a5-4413-8111-f39e0e6d8d21.png" alt="Emilia Rice" align="center" width="600px">|<img src="https://user-images.githubusercontent.com/67278339/221425420-4198afbb-fd7a-41a1-96f2-42c2c715f076.png" alt="Emilia Rice" align="center" width="600px">|
 |---|---|
@@ -58,8 +58,7 @@
 |<img src="https://user-images.githubusercontent.com/67278339/221426157-64268f2e-1946-455c-9245-61d0fcfe1cc9.png" alt="Karla Rice" align="center" width="600px">|<img src="https://user-images.githubusercontent.com/67278339/221426162-8477edff-82ec-47e3-9c9f-de98842f581f.png" alt="Karla Rice" align="center" width="600px">|
 |---|---|
 
-### 🌸z0mbi3:
+### 🌸z0mbi3
 
 |<img src="https://user-images.githubusercontent.com/67278339/221426212-d019956b-08c5-4c09-8375-bb7a377f5024.png" alt="z0mbi3 Rice" align="center" width="600px">|<img src="https://user-images.githubusercontent.com/67278339/221426218-49131fb7-e750-4bee-94a3-f26397760ec8.png" alt="z0mbi3 Rice" align="center" width="600px">|
 |---|---|
-

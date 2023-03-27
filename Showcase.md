@@ -63,7 +63,13 @@
 |<img src="https://user-images.githubusercontent.com/67278339/221426212-d019956b-08c5-4c09-8375-bb7a377f5024.png" alt="z0mbi3 Rice" align="center" width="600px">|<img src="https://user-images.githubusercontent.com/67278339/221426218-49131fb7-e750-4bee-94a3-f26397760ec8.png" alt="z0mbi3 Rice" align="center" width="600px">|
 |---|---|
 
+### Terminal
 <img src="https://user-images.githubusercontent.com/67278339/221605474-21d65156-0cf7-485c-bd1a-40792c37817e.png" alt="Fetch">
 
+### Neovim
 ![nvim](https://user-images.githubusercontent.com/67278339/221430203-23308e84-c974-4481-8c17-9aab53b37766.gif)
+
+### Firefox Theme (z0mbi3 Fox)
+![z0mbi3-Fox](https://user-images.githubusercontent.com/67278339/228022928-5184eae8-648b-473b-a7c2-6c9ce38c1bfe.png)
+
 

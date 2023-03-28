@@ -69,4 +69,4 @@
 ### Neovim
 ![nvim](https://user-images.githubusercontent.com/67278339/221430203-23308e84-c974-4481-8c17-9aab53b37766.gif)
 
-<img src="https://user-images.githubusercontent.com/67278339/228022928-5184eae8-648b-473b-a7c2-6c9ce38c1bfe.png" alt="Firefox theme - z0mbi3-Fox" width="700">
+<img src="https://user-images.githubusercontent.com/67278339/228313955-670436db-d502-4249-9817-d67e3de86aa1.png" alt="Firefox theme - z0mbi3-Fox" width="700">

@@ -4,4 +4,4 @@ Remember that the dotfiles are only a starting point, you will probably need to 
 
 I've always loved watching RICES on [r/unixporn](https://www.reddit.com/r/unixporn/). I started to create mine, but after a while you get bored. So why have 1 if you can have 12.
 
-You can also go through the questions and answers section and you will surely get an answer to some of your questions.
+You can also go through the [questions and answers](https://github.com/gh0stzk/dotfiles/wiki/Questions---Answers) section and you will surely get an answer to some of your questions.

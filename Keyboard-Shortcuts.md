@@ -2,7 +2,7 @@ Here is a list of all the hotkeys configured in my dotfiles so you can manage an
 
 ## User hotkeys
  
-### Open Terminal (alacritty)
+##### Open Terminal
 super + Return
 	OpenApps --terminal
 	

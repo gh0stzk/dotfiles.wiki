@@ -8,7 +8,7 @@ I don't like to add things that I haven't tested, because when people ask me how
 There is no shutdown menu. Yes, I'm sorry but I'm that kind of guy who loves Arch Linux for its minimalism.
 I could add it, of course I could, there are some very nice ones made with rofi.
 
-But... I need 5 clicks to turn off my machine, I don't see the need for it when I can press `ctrl + super + alt + p` to shutdown my pc in a half time than if i did it through a menu.
+But... I need 4 or 5 clicks to turn off my machine, I don't see the need for it when I can press `ctrl + super + alt + p` to shutdown my pc in a half time than if i did it through a menu.
 
 You can go through the list of keyboard shortcuts
 

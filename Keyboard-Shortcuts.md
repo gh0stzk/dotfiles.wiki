@@ -3,24 +3,19 @@ Here is a list of all the hotkeys configured in my dotfiles so you can manage an
 ## User hotkeys
  
 ##### Open Terminal
-super + Return
-	OpenApps --terminal
+`super + Return`
 	
-### Open floating Terminal
-super + alt + Return
-	OpenApps --floating
+##### Open floating Terminal
+`super + alt + Return`
 
-### Menu aplicaciones
+##### Apps Menu
 super + @space
-	OpenApps --menu
 
-### Theme Selector
+##### Theme Selector
 alt + @space
-	RiceSelector & disown
 
 ### Power off, Reboot, Log out, Lockscreen, kill an app
 ctrl + super + alt + {p,r,q,l,k}
-	{systemctl poweroff, systemctl reboot,bspc quit,physlock -d,xkill}
 
 ### Apps
 shift + alt + {b,g,n,p,r,t,w,m,v,k}

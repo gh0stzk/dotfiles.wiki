@@ -3,7 +3,7 @@
 Because I don't have 2 monitors.
 I don't like to add things that I haven't tested, because when people ask me how to solve a problem or have a question, I won't even know how to help.
 
-2. **Where is the power menu, how i can shutdown or restart mi pc???**
+2. **Where is the power menu, how i can shutdown or restart my pc???**
 
 There is no power menu. Yes, I'm sorry but I'm that kind of guy who loves Arch Linux for its minimalism.
 I could add it, of course I could, there are some very nice ones made with rofi.

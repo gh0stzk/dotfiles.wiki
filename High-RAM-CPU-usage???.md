@@ -1,12 +1,13 @@
+**Update: On April 19, 2023, I updated my dotfiles. Now the default backend in the picom configuration is "glx"**
+
 The most likely cause for this behavior is the picom configuration.
 We all have different hardware, different graphics drivers, etc etc.
 
 I tested my dotfiles on 3 different machines, with high-end, mid-range and low-end hardware.
 
-On modern and mid-range hardware the best working backend is "glx" on low end hardware the best working is "xrander".
-However xrander also works fine (on my machines) on modern hardware.
+On modern and mid-range hardware the best working backend is "glx" on low end hardware the best working is "xrender".
 
-For that reason my dotfiles use the xrander backend by default.
+My dotfiles use the ~~xrender~~ backend by default.
 
 ***
 

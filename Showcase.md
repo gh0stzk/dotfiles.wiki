@@ -54,6 +54,7 @@
 |---|---|
 
 ### 🌸Karla
+![ShoT_2023-05-18-08-48-33_1600x900](https://github.com/gh0stzk/dotfiles/assets/67278339/c30eba84-5c18-4397-9e92-3d8735b46d7b)
 
 |<img src="https://user-images.githubusercontent.com/67278339/221426157-64268f2e-1946-455c-9245-61d0fcfe1cc9.png" alt="Karla Rice" align="center" width="600px">|<img src="https://user-images.githubusercontent.com/67278339/221426162-8477edff-82ec-47e3-9c9f-de98842f581f.png" alt="Karla Rice" align="center" width="600px">|
 |---|---|

@@ -33,4 +33,4 @@ Then copy the following code depending on the number of monitors you have, I wil
 	bspc wm -O "$MONITOR_2" "$MONITOR_1" "$MONITOR_3"
 ```
 
-These are two examples of how to add more than one monitor to bspwm, edit the names of your monitors and test your configuration.
+These are two examples of how to add more than one monitor to bspwm, edit the names of your monitors **reboot** and test your configuration.

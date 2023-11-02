@@ -30,8 +30,8 @@
 
 ### 🌸Isabel
 
-|<img src="https://user-images.githubusercontent.com/67278339/221425911-51a5f5af-ef6d-421a-83f8-ad10ad73903e.png" alt="Isabel Rice" align="center" width="600px">|<img src="https://user-images.githubusercontent.com/67278339/221425915-55c6b711-9456-4b60-a1a2-8a986e45e2c4.png" alt="Isabel Rice" align="center" width="600px">|
-|---|---|
+|<img src="https://user-images.githubusercontent.com/67278339/280122377-5a29c4d2-2b75-4ed7-ae75-2017e63e1ac0.gif" alt="Isabel Rice" align="center" width="800px">|
+|---|
 
 ### 🌸Silvia
 

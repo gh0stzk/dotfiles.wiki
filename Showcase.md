@@ -45,8 +45,8 @@
 
 ### 🌸Pamela
 
-|<img src="https://user-images.githubusercontent.com/67278339/221426074-0871239b-1e21-4a12-837d-2320b785bda9.png" alt="Pamela Rice" align="center" width="600px">|<img src="https://user-images.githubusercontent.com/67278339/221426076-9aae13b0-0f1e-430a-b53a-80d0d9cfa2a4.png" alt="Pamela Rice" align="center" width="600px">|
-|---|---|
+|<img src="https://user-images.githubusercontent.com/67278339/280140427-91065203-d516-4174-937c-4171c4b0982d.gif" alt="Pamela Rice" align="center" width="800px">|
+|---|
 
 ### 🌸Cristina
 

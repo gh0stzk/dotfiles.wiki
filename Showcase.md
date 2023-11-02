@@ -25,8 +25,8 @@
 
 ### 🌸Cynthia
 
-|<img src="https://user-images.githubusercontent.com/67278339/221425848-a28fda79-9b3f-4cba-9e56-ea4759cd56e2.png" alt="Cynthia Rice" align="center" width="600px">|<img src="https://user-images.githubusercontent.com/67278339/221425853-ce5af1fe-f03d-48cc-a4d3-445adbe3e566.png" alt="Cynthia Rice" align="center" width="600px">|
-|---|---|
+|<img src="https://user-images.githubusercontent.com/67278339/280119917-c7c5a890-f41f-441f-9e6c-ed78a89644c0.gif" alt="Cynthia Rice" align="center" width="800px">|
+|---|
 
 ### 🌸Isabel
 

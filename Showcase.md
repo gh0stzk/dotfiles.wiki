@@ -15,8 +15,8 @@
 
 ### 🌸Aline
 
-|<img src="https://user-images.githubusercontent.com/67278339/221425672-0da23a62-bb1a-4409-b18d-756cf479f517.png" alt="Aline Rice" align="center" width="600px">|<img src="https://user-images.githubusercontent.com/67278339/221425682-e5676155-1bbc-47a5-ba15-307513c44d06.png" alt="Aline Rice" align="center" width="600px">|
-|---|---|
+|<img src="https://user-images.githubusercontent.com/67278339/280096155-a8ad82a7-aaed-459f-9d78-a0d40e0dff20.gif" alt="Aline Rice" align="center" width="800px">|
+|---|
 
 ### 🌸Andrea
 

@@ -35,8 +35,8 @@
 
 ### 🌸Silvia
 
-|<img src="https://user-images.githubusercontent.com/67278339/221425959-3ce172d2-6046-482d-a0d0-fbed7b6c6528.png" alt="Silvia Rice" align="center" width="600px">|<img src="https://user-images.githubusercontent.com/67278339/221425966-3e5e9db1-4e60-4b21-8c00-8235e7dde733.png" alt="Silvia Rice" align="center" width="600px">|
-|---|---|
+|<img src="https://user-images.githubusercontent.com/67278339/280125605-68288ba0-4207-45df-b205-d9386da9e74b.gif" alt="Silvia Rice" align="center" width="800px">|
+|---|
 
 ### 🌸Melissa
 

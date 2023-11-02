@@ -50,8 +50,8 @@
 
 ### 🌸Cristina
 
-|<img src="https://user-images.githubusercontent.com/67278339/221426114-5f088fd6-1b45-4ea2-a08c-3a55ab04deb5.png" alt="Cristina Rice" align="center" width="600px">|<img src="https://user-images.githubusercontent.com/67278339/221426116-0c247a00-c870-4120-9b46-fbd4a1913af2.png" alt="Cristina Rice" align="center" width="600px">|
-|---|---|
+|<img src="https://user-images.githubusercontent.com/67278339/280142916-8efee03e-ef90-4e1e-b8e1-22682e992c44.gif" alt="Cristina Rice" align="center" width="800px">|
+|---|
 
 ### 🌸Karla
 

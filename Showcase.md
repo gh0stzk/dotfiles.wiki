@@ -20,8 +20,8 @@
 
 ### 🌸Andrea
 
-|<img src="https://user-images.githubusercontent.com/67278339/221425744-9144328f-3993-4ed8-91b9-a8522ae8460a.png" alt="Andrea Rice" align="center" width="600px">|<img src="https://user-images.githubusercontent.com/67278339/221425748-4a6ab441-886a-4400-b9df-5fef2a6cfb23.png" alt="Andrea Rice" align="center" width="600px">|
-|---|---|
+|<img src="https://user-images.githubusercontent.com/67278339/280106502-e39398d5-b168-4b6c-8a3b-7be56ce2e972.gif" alt="Andrea Rice" align="center" width="800px">|
+|---|
 
 ### 🌸Cynthia
 

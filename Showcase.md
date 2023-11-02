@@ -5,13 +5,13 @@
 
 ### 🌸Emilia
 
-|<img src="https://user-images.githubusercontent.com/67278339/221425369-13143094-17a5-4413-8111-f39e0e6d8d21.png" alt="Emilia Rice" align="center" width="600px">|<img src="https://user-images.githubusercontent.com/67278339/221425420-4198afbb-fd7a-41a1-96f2-42c2c715f076.png" alt="Emilia Rice" align="center" width="600px">|
-|---|---|
+|<img src="https://user-images.githubusercontent.com/67278339/280086651-5fd10c1e-c8b2-43bf-b1c1-6016587b7065.gif" alt="Emilia Rice" align="center" width="800px">|
+|---|
 
 ### 🌸Jan
 
-|<img src="https://user-images.githubusercontent.com/67278339/221425541-54cdbc53-c3b3-46a6-ad3f-ede996eabc6a.png" alt="Jan Rice" align="center" width="600px">|<img src="https://user-images.githubusercontent.com/67278339/221425550-05f6362b-0a4a-48c0-a87d-044cc38af8e6.png" alt="Jan Rice" align="center" width="600px">|
-|---|---|
+|<img src="https://user-images.githubusercontent.com/67278339/280092901-3ee2c2a5-e014-4185-b313-02ee3cb51df9.gif" alt="Jan Rice" align="center" width="800px">|
+|---|
 
 ### 🌸Aline
 

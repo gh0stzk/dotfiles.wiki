@@ -55,8 +55,8 @@
 
 ### 🌸Karla
 
-|<img src="https://user-images.githubusercontent.com/67278339/239428839-c30eba84-5c18-4397-9e92-3d8735b46d7b.png" alt="Karla Rice" align="center" width="600px">|<img src="https://github-production-user-asset-6210df.s3.amazonaws.com/67278339/239429213-2d3d62ae-3c7b-4c7a-b50a-637517145c7a.png" alt="Karla Rice" align="center" width="600px">|
-|---|---|
+|<img src="https://user-images.githubusercontent.com/67278339/280145233-45c9158a-d25c-4b67-b430-ecb402243f42.gif" alt="Karla Rice" align="center" width="800px">|
+|---|
 
 ### 🌸z0mbi3
 

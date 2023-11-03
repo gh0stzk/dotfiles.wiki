@@ -5,7 +5,7 @@
 
 ### 🌸Emilia
 
-|<img src="https://user-images.githubusercontent.com/67278339/280108676-8dfb1568-e849-4323-932f-3a77fd079820.gif" alt="Emilia Rice" align="center" width="800px">|
+|<img src="https://github.com/gh0stzk/dotfiles/assets/67278339/8f56d12d-4efa-4024-99e1-4679591b45ca" alt="Emilia Rice" align="center" width="600px">|
 |---|
 
 ### 🌸Jan

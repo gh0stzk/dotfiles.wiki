@@ -5,62 +5,62 @@
 
 ### 🌸Emilia
 
-|<img src="https://github.com/gh0stzk/dotfiles/assets/67278339/8f56d12d-4efa-4024-99e1-4679591b45ca" alt="Emilia Rice" align="center" width="600px">|
+|<img src="https://github.com/gh0stzk/dotfiles/assets/67278339/8f56d12d-4efa-4024-99e1-4679591b45ca" alt="Emilia Rice" align="center" width="800px">|
 |---|
 
 ### 🌸Jan
 
-|<img src="https://user-images.githubusercontent.com/67278339/280092901-3ee2c2a5-e014-4185-b313-02ee3cb51df9.gif" alt="Jan Rice" align="center" width="800px">|
+|<img src="https://github.com/gh0stzk/dotfiles/assets/67278339/6e4959b7-6d07-42c6-8ede-2f3c16094ad2" alt="Jan Rice" align="center" width="800px">|
 |---|
 
 ### 🌸Aline
 
-|<img src="https://user-images.githubusercontent.com/67278339/280096155-a8ad82a7-aaed-459f-9d78-a0d40e0dff20.gif" alt="Aline Rice" align="center" width="800px">|
+|<img src="https://github.com/gh0stzk/dotfiles/assets/67278339/874fe328-de49-4af9-8381-fce80fa9f11b" alt="Aline Rice" align="center" width="800px">|
 |---|
 
 ### 🌸Andrea
 
-|<img src="https://user-images.githubusercontent.com/67278339/280106502-e39398d5-b168-4b6c-8a3b-7be56ce2e972.gif" alt="Andrea Rice" align="center" width="800px">|
+|<img src="https://github.com/gh0stzk/dotfiles/assets/67278339/1bfd302f-0e3f-4973-975b-56c78d6140ee" alt="Andrea Rice" align="center" width="800px">|
 |---|
 
 ### 🌸Cynthia
 
-|<img src="https://user-images.githubusercontent.com/67278339/280119917-c7c5a890-f41f-441f-9e6c-ed78a89644c0.gif" alt="Cynthia Rice" align="center" width="800px">|
+|<img src="https://github.com/gh0stzk/dotfiles/assets/67278339/e927c626-38a7-4317-b885-076055918695" alt="Cynthia Rice" align="center" width="800px">|
 |---|
 
 ### 🌸Isabel
 
-|<img src="https://user-images.githubusercontent.com/67278339/280122377-5a29c4d2-2b75-4ed7-ae75-2017e63e1ac0.gif" alt="Isabel Rice" align="center" width="800px">|
+|<img src="https://github.com/gh0stzk/dotfiles/assets/67278339/f2a0002f-3370-4361-9301-08abadcad600" alt="Isabel Rice" align="center" width="800px">|
 |---|
 
 ### 🌸Silvia
 
-|<img src="https://user-images.githubusercontent.com/67278339/280125605-68288ba0-4207-45df-b205-d9386da9e74b.gif" alt="Silvia Rice" align="center" width="800px">|
+|<img src="https://github.com/gh0stzk/dotfiles/assets/67278339/616c2d93-fabf-41c2-9ab8-9c7b4d6a2e35" alt="Silvia Rice" align="center" width="800px">|
 |---|
 
 ### 🌸Melissa
 
-|<img src="https://user-images.githubusercontent.com/67278339/280127114-1008451a-7261-414e-ad15-2649f74f35b9.gif" alt="Melissa Rice" align="center" width="800px">|
+|<img src="https://github.com/gh0stzk/dotfiles/assets/67278339/a63e250d-c5d1-4360-afd7-cf64bf55a0fc" alt="Melissa Rice" align="center" width="800px">|
 |---|
 
 ### 🌸Pamela
 
-|<img src="https://user-images.githubusercontent.com/67278339/280140427-91065203-d516-4174-937c-4171c4b0982d.gif" alt="Pamela Rice" align="center" width="800px">|
+|<img src="https://github.com/gh0stzk/dotfiles/assets/67278339/f9e85839-53c9-4e15-a800-8a2f7ca40691" alt="Pamela Rice" align="center" width="800px">|
 |---|
 
 ### 🌸Cristina
 
-|<img src="https://user-images.githubusercontent.com/67278339/280142916-8efee03e-ef90-4e1e-b8e1-22682e992c44.gif" alt="Cristina Rice" align="center" width="800px">|
+|<img src="https://github.com/gh0stzk/dotfiles/assets/67278339/e14c6777-25f6-4621-a88b-4fda71dbcc7f" alt="Cristina Rice" align="center" width="800px">|
 |---|
 
 ### 🌸Karla
 
-|<img src="https://user-images.githubusercontent.com/67278339/280145233-45c9158a-d25c-4b67-b430-ecb402243f42.gif" alt="Karla Rice" align="center" width="800px">|
+|<img src="https://github.com/gh0stzk/dotfiles/assets/67278339/5455afdf-cc2f-4a8c-8fcd-526c59066d50" alt="Karla Rice" align="center" width="800px">|
 |---|
 
 ### 🌸z0mbi3
 
-|<img src="https://user-images.githubusercontent.com/67278339/280173121-8d0d80c4-b847-413e-a1e0-8117aaa71754.gif" alt="z0mbi3 Rice" align="center" width="700px">|
+|<img src="https://github.com/gh0stzk/dotfiles/assets/67278339/ff65caa8-6a15-4873-bf05-edf89ac0985d" alt="z0mbi3 Rice" align="center" width="700px">|
 |---|
 
 ### Terminal

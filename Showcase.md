@@ -4,9 +4,14 @@
 |---|
 
 ### 🌸Emilia
+<table align="center">
+    <tr>
+        <td>
+            <img src="https://github.com/gh0stzk/dotfiles/assets/67278339/8f56d12d-4efa-4024-99e1-4679591b45ca" alt="Emilia Rice" align="center" width="800px">
+        </td>
+    </tr>
+</table>
 
-|<img src="https://github.com/gh0stzk/dotfiles/assets/67278339/8f56d12d-4efa-4024-99e1-4679591b45ca" alt="Emilia Rice" align="center" width="800px">|
-|---|
 
 ### 🌸Jan
 

@@ -6,7 +6,7 @@ You can see all the keybinds with `Alt + F1`
 `super + Return`
 
 #### Open floating Terminal
-super + alt + Return
+`super + alt + Return`
 
 #### App Menu (Rofi)
 `super + @space`

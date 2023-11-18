@@ -1,6 +1,6 @@
-### ☄️Theme Selector 
+### ☄️Theme Selector
 
-|<img src="https://user-images.githubusercontent.com/67278339/221426400-6029bdd7-f183-4860-9ade-a5fe35d2251a.png" alt="Themes bspwm" align="center" width="400px">|
+|<img src="https://github.com/gh0stzk/dotfiles/assets/67278339/5d13a0de-e9cd-4e7f-a778-22b00a868a90" alt="Themes bspwm" align="center" width="400px">|
 |---|
 
 ### 🌸Emilia

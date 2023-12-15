@@ -88,7 +88,7 @@ You can see all the keybinds with `Alt + F1`
 |Swap windows|`super` + `shift` + `[Left,Down,Up,Right]`|
 |Switch workspace|`super` + `ctrl` + `[Left,Right]`|
 
-**Move windows & Resizing
+**Move windows & Resizing**
 
 |Action|Keybinds|
 |:-|:-|

@@ -49,85 +49,52 @@ You can see all the keybinds with `Alt + F1`
 |Increase transparency|`ctrl` + `alt` + `plus`|
 |Decrease transparency|`ctrl` + `alt` + `minus`|
 |Reset transparency|`ctrl` + `alt` + `t`|
+|Screenshot Now|`Print`|
+|Screenshot Select|`ctrl` + `Print`|
+|Screenshot in 10s|`alt` + `Print`|
+|Screenshot active window|`shift` + `Print`|
 
+**BSPWM**
 
+|Action|Keybinds|
+|:-|:-|
+|Reload BSPWM|`super` + `alt` + `r`|
+|Close a window|`super` + `q`|
+|force close a window|`super` + `shift` + `q`|
+|Reload Keybindings|`super` + `Esc`|
 
-#### Screenshot Now
-`Print`
+**Bspwm layouts and windows**
 
-#### Screenshot Select
-`ctrl + Print`
+|Action|Keybinds|
+|:-|:-|
+|alternate between the tiled and monocle layout|`super` + `m`|
+|set the window state tiled|`super` + `t`|
+|set the window state pseudo tiled|`super` + `shift` + `t`|
+|set the window state floating|`super` + `s`|
+|set the window state fullscreen|`super` + `f`|
+|set window flag to marked|`ctrl` + `alt` + `m`|
+|set window flag to lock|`ctrl` + `alt` + `x`|
+|set window flag to sticky|`ctrl` + `alt` + `s`|
+|set window flag to private|`ctrl` + `alt` + `p`|
+|Hide/Unhide Window|`ctrl` + `alt` + `h`|
 
-#### Screenshot in 10s
-`alt + Print`
+**Workspaces, Windows & Movements**
 
-#### Screenshot active window
-`shift + Print`
+|Action|Keybinds|
+|:-|:-|
+|Rotate windows|`super` + `r`|
+|Circulate windows|`super` + `c`|
+|Change focus of the windows|`super` + `[Left,Down,Up,Right]`|
+|Swap windows|`super` + `shift` + `[Left,Down,Up,Right]`|
+|Switch workspace|`super` + `ctrl` + `[Left,Right]`|
 
-#### Volume control
-`XF86Audio{RaiseVolume,LowerVolume,Mute}`
+**Move windows & Resizing
 
-#### Music Control
-`XF86Audio{Next,Prev,Play,Stop}`
-
-***
-
-#### Reload BSPWM
-`super + alt + r`
-
-#### close and kill
-`super + {_,shift + }q`
-	
-#### Reload Keybindings
-`super + Escape`
-
-#### alternate between the tiled and monocle layout
-`super + m`
-
-#### set the window state (tiled, pseudo tiled, floating, fullscreen)
-`super + {t,shift + t,s,f}`
-
-#### set the node flags (marked, lock, sticky, private)
-`ctrl + alt {m,x,s,p}`
-
-#### Hide/Unhide Window
-`ctrl + alt + h`
-
-#### rotate desktop
-`super + r`
-
-#### Circulate the leaves of the tree
-`super + c`
-
-#### Change focus of the Node or Swap Nodes
-`super + {_,shift + }{Left,Down,Up,Right}`
-
-#### Switch workspace
-`super + ctrl + {Left,Right}`
-
-#### focus the last node/desktop
-`super + {grave,Tab}`
-
-#### Send a window to another workspace
-`super + ctrl + {1-9,0}`
-	
-#### Send a window to another workspace directionally
-`super + ctrl + shift + {Left,Right}`
-
-#### preselect the direction
-`super + ctrl + {h,j,k,l}`
-
-#### cancel the preselection for the focused node
-`super + ctrl + space`
-
-#### cancel the preselection for the focused desktop
-`super + ctrl + shift + space`
-	
-#### expand a window
-`super + alt + {Left,Down,Up,Right}`
-
-#### contract a window
-`super + alt + shift + {Left,Down,Up,Right}`
-
-#### move a floating window
-`alt + shift {Left,Down,Up,Right}`
+|Action|Keybinds|
+|:-|:-|
+|Move to a specific workspace|`super` + `ctrl` + `[1-9]`|
+|Move a window to a specific workspace|`super` + `ctrl` + `shift` `[1-9]`|
+|Move a window directionally and follow it|`super` + `ctrl` + `shift` + `[Left,Right]`|
+|Resize expand a window|`super` + `alt` + `[Left,Down,Up,Right]`|
+|Resize contract a window|`super` + `alt` + `shift` + `[Left,Down,Up,Right]`|
+|Move a floating window|`alt` + `shift` + `[Left,Down,Up,Right]`|

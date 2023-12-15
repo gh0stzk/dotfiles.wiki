@@ -16,6 +16,7 @@ You can see all the keybinds with `Alt + F1`
 |App menu|`super` + `@space`|
 |Theme selection|`alt` + `@space`|
 |Wallpaper selection|`super` + `alt` + `w`|
+|Jgmenu|`Right click on desktop`|
 
 **Apps (browser, editor, filemanager)**
 
@@ -33,23 +34,23 @@ You can see all the keybinds with `Alt + F1`
 |Neovim|`shift` + `alt` + `v`|
 |Ncmpcpp|`shift` + `alt` + `k`|
 
-#### jgmenu (Right click on desktop)
-`~button3`
+**System & Utilities**
 
-#### Scratchpad
-`super + alt + o`
+|Action|Keybinds|
+|:-|:-|
+|Scratchpad|`super` + `alt` + `o`|
+|Power off|`ctrl` + `super` + `alt` +`p`|
+|Reboot|`ctrl` + `super` + `alt` +`r`|
+|Logout|`ctrl` + `super` + `alt` +`q`|
+|Lockscreen|`ctrl` + `super` + `alt` +`l`|
+|Kill app|`ctrl` + `super` + `alt` +`k`|
+|Hide Bar|`super` + `h`|
+|Show Bar|`super` + `u`|
+|Increase transparency|`ctrl` + `alt` + `plus`|
+|Decrease transparency|`ctrl` + `alt` + `minus`|
+|Reset transparency|`ctrl` + `alt` + `t`|
 
-#### Power off, Reboot, Log out, Lockscreen, kill an app
-`ctrl + super + alt + {p,r,q,l,k}`
 
-#### Hide/Show Bar (Polybar and/or eww)
-`super + {h,u}`
-
-#### Change transparency on focused window
-`ctrl + alt + {plus,minus,t}`
-
-#### Random wallpaper
-`super + alt + w`
 
 #### Screenshot Now
 `Print`

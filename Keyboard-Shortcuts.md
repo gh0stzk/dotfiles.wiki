@@ -2,39 +2,36 @@ Here is a list of all the hotkeys configured in my dotfiles so you can manage an
 
 You can see all the keybinds with `Alt + F1`
 
-#### Open Terminal (alacritty)
-`super + Return`
+**Terminals**
 
-#### Open floating Terminal
-`super + alt + Return`
+|Action|Keybinds|
+|:-|:-|
+|Terminal|`super` + `Enter`|
+|Floating Terminal|`super` + `alt` + `Enter`|
 
-#### App Menu (Rofi)
-`super + @space`
+**Menus**
 
-***
+|Action|Keybinds|
+|:-|:-|
+|App menu|`super` + `@space`|
+|Theme selection|`alt` + `@space`|
+|Wallpaper selection|`super` + `alt` + `w`|
 
-#### Apps (browser, editor, filemanager)
-`shift + alt + {b,g,n}`
+**Apps (browser, editor, filemanager)**
 
-#### Terminal apps (ranger, nvim, ncmpcpp)
-`shift + alt + {r,v,k}`
+|Action|Keybinds|
+|:-|:-|
+|Browser|`shift` + `alt` + `b`|
+|Editor|`shift` + `alt` + `g`|
+|File Manager|`shift` + `alt` + `n`|
 
-#### Pavucontrol
-`shift + alt + p`
+**Terminal apps (ranger, nvim, ncmpcpp)**
 
-#### Telegram
-`shift + alt + t`
-
-#### WhatsApp
-`shift + alt + w`
-
-***
-
-#### Show keybindings help
-`alt + F1`
-
-#### Theme Selector
-`alt + @space`
+|Action|Keybinds|
+|:-|:-|
+|Ranger|`shift` + `alt` + `r`|
+|Neovim|`shift` + `alt` + `v`|
+|Ncmpcpp|`shift` + `alt` + `k`|
 
 #### jgmenu (Right click on desktop)
 `~button3`

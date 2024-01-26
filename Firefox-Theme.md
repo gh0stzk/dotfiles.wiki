@@ -34,8 +34,8 @@ You are done.
 ### I don't want the firefox theme
 
 If you do not want the Firefox theme, you have to delete the necessary files to leave it as default
-1. Delete the **"Chrome"** directory and the file **"user.js"** located at `~/.mozilla/firefox/####.default-release/`
+1. Delete the **"Chrome"** directory and the file **"user.js"** located at `~/.mozilla/firefox/####.default-release/` Where _####_ are random numbers.
 
 2. If you had your firefox theme, this will be in .RiceBackup folder in your home,just copy it again.
 
-Where #### are random numbers. Restart firefox and you are done.
+Restart firefox and you are done.

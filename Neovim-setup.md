@@ -25,3 +25,6 @@ But of course you can add more and in case you don't know how, here is the YouTu
 
 ![ezgif com-animated-gif-maker](https://github.com/gh0stzk/dotfiles/assets/67278339/17a1eb30-437e-4bf2-980c-6a410eff76bb)
 
+##### Maps
+Under construction.
+

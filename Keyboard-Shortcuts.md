@@ -44,8 +44,8 @@ You can see all the keybinds with `Alt + F1`
 |Logout|`ctrl` + `super` + `alt` +`q`|
 |Lockscreen|`ctrl` + `super` + `alt` +`l`|
 |Kill app|`ctrl` + `super` + `alt` +`k`|
-|Hide Bar|`super` + `h`|
-|Show Bar|`super` + `u`|
+|Hide Bar|`super` + `alt` + `h`|
+|Show Bar|`super` + `alt` + `u`|
 |Increase transparency|`ctrl` + `alt` + `plus`|
 |Decrease transparency|`ctrl` + `alt` + `minus`|
 |Reset transparency|`ctrl` + `alt` + `t`|
@@ -83,18 +83,9 @@ You can see all the keybinds with `Alt + F1`
 |Action|Keybinds|
 |:-|:-|
 |Rotate windows|`super` + `r`|
-|Circulate windows|`super` + `c`|
 |Change focus of the windows|`super` + `[Left,Down,Up,Right]`|
 |Swap windows|`super` + `shift` + `[Left,Down,Up,Right]`|
-|Switch workspace|`super` + `ctrl` + `[Left,Right]`|
+|Switch workspace|`super` + `[Left,Right]`|
 
-**Move windows & Resizing**
 
-|Action|Keybinds|
-|:-|:-|
-|Move to a specific workspace|`super` + `ctrl` + `[1-9]`|
-|Move a window to a specific workspace|`super` + `ctrl` + `shift` `[1-9]`|
-|Move a window directionally and follow it|`super` + `ctrl` + `shift` + `[Left,Right]`|
-|Resize expand a window|`super` + `alt` + `[Left,Down,Up,Right]`|
-|Resize contract a window|`super` + `alt` + `shift` + `[Left,Down,Up,Right]`|
-|Move a floating window|`alt` + `shift` + `[Left,Down,Up,Right]`|
+Under constructio, press F1 to see all keybindings.

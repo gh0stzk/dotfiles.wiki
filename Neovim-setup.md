@@ -3,17 +3,15 @@ I try to make a simple but powerful neovim configuration, of course if you are a
 ##### Plugins included:
 - Alpha
 - Autopairs
-- Bufferline
+- Barbar
 - Comments
 - LSP stuff (completions, snippets, code actions, definitions, etc)
 - Highlight-colors
 - Indent-blankline
 - Lualine
 - Neotree
-- None-ls (null-ls)
-- OneDark Pro colorscheme (The colors adapt to different rices.)
-- Rainbow delimiters
-- Ranger
+- Conform
+- Tokyio-Night theme (The colors adapt to different rices.)
 - Telescope
 - Treesitter
 

@@ -10,10 +10,12 @@ I try to make a simple but powerful neovim configuration, of course if you are a
 - Indent-blankline
 - Lualine
 - Neotree
+- Spectre
 - Conform
 - Tokyio-Night theme (The colors adapt to different rices.)
 - Telescope
 - Treesitter
+- Which-Key
 
 Lazy is used to manage plugins and of course the configuration is in lua. Loading time is **Startuptime: 44.1ms**.
 

@@ -28,3 +28,15 @@ Or you can use my RiceEditor app to change it and apply on the fly your changes.
 If you do it manually you will have to restart bspwm with `super + alt + r` or change the theme and return to the same theme again.
 
 The changes are per theme, in each theme, you can have a different engine. That is, in one theme you can have an image without it changing, in another theme you can have an animated wallpaper, in another you can have a random image from the directory that you decide, etc..
+
+### Wallpapers animados
+
+You can choose to set your animated wallpaper between 3 different types of files, mp4, mkv and gif.
+
+I added 7 animated wallpapers in the folder ~/.config/bspwm/src/assets/ in mp4 format and with a size of 1600x900
+
+The problem is that if your resolution is greater than 1600x900 you will probably see black borders in the corners. And I added those videos as a reference and trying to make them weigh as little as possible, they all have a resolution of 1600x900.
+
+But that is solved in 2 ways, the simplest, download your gifs, or your own videos, there are many pages that offer animated wallpapers.
+
+The other, let's imagine that you really liked one of the videos that I uploaded as a reference to have them as wallpapers, but for your resolution they appear with black corners, well you just have to change the size of the video and you can do it online in a very easy way. Simple, I use the page https://ezgif.com/resize-video, just attach the video and change the resolution to your resolution. Download it and that's it.

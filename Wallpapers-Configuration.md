@@ -29,8 +29,7 @@ If you do it manually you will have to restart bspwm with `super + alt + r` or c
 
 The changes are per theme, in each theme, you can have a different engine. That is, in one theme you can have an image without it changing, in another theme you can have an animated wallpaper, in another you can have a random image from the directory that you decide, etc..
 
-### Wallpapers animados
-
+### Animated wallpapers
 You can choose to set your animated wallpaper between 3 different types of files, mp4, mkv and gif.
 
 I added 7 animated wallpapers in the folder ~/.config/bspwm/src/assets/ in mp4 format and with a size of 1600x900

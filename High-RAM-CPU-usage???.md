@@ -7,45 +7,25 @@ I tested my dotfiles on 3 different machines, with high-end, mid-range and low-e
 
 On modern and mid-range hardware the best working backend is "glx" on low end hardware the best working is "xrender".
 
-My dotfiles use the ~~xrender~~ backend by default.
+My dotfiles use the ~~xrender~~ glx backend by default.
 
 ***
 
 But if you have been experiencing high ram consumption and/or CPU usage, you should try changing the backend used.
 
-To do this open the picom.conf file located at HOME/.config/bspwm/rices/RICE NAME/picom.conf (You will need to do with the 12 rices)
-
-Look for line 99
+To do this open the picom.conf file located at `HOME/.config/bspwm/src/config/`
 
 ![ShoT_2023-04-15-10-44-07_1600x900](https://user-images.githubusercontent.com/67278339/232267995-80eb1d37-31ad-431b-9e90-e14eb669df21.png)
 
-Comment that line and uncomment the above one and it should look like this;
+Change backend = "" for xrender, glx or egl 
 
-![ShoT_2023-04-15-10-49-18_1600x900](https://user-images.githubusercontent.com/67278339/232268674-feb3bea2-2602-4e93-ad77-86da2878a313.png)
+`backend = "xrender"` for example.
 
 Save the settings and restart your pc.
 
 ***
 
-In November 14 2022, the new picom release make **experimental-backends** as default and add the **legacy-backends** option.
-
-For that reason in my bspwmrc configuration file I added the following code starting at line 70:
-
-```
-# Launch picom // If you have old hardware or encounter problems 
-# uncomment the picom "--legacy-backends" line and comment the current one.
-picom --config "$HOME"/.config/bspwm/rices/"$RICETHEME"/picom.conf &
-#picom --legacy-backends --config "$HOME"/.config/bspwm/rices/"$RICETHEME"/picom.conf &
-```
-If you have low-end or old hardware, it is probably better that you use the option `picom --legacy-backends --config "$HOME"/.config/bspwm/rices/"$RICETHEME"/picom.conf &`
-
-And keep the configuration `backend="xrender";` in picom.conf
-
-If your hardware is high-end or is not old, possibly the best configuration will be to keep the default option `picom --config "$HOME"/.config/bspwm/rices/"$RICETHEME"/picom.conf &`
-
-With the configuration `backend="glx";` in picom.conf
-
-There is also a new backend called "egl" maybe you should try it!
+If you are on an virtual machine, be sure you configure your hardware accelerarion properly and change the picom backend to xrender.
 
 ***
 

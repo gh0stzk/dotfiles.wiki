@@ -22,8 +22,8 @@ Look for those lines in each file and modify the directory where your music file
 
 _In all 3 files, the directory must be the same_.
 
-* Open the ncmpcpp player with `shift + alt + k` or open a terminal and type **ncmpcpp**.
-Once you open ncmpcpp press the "u" key to refresh the mpd database and your songs should appear.
+* Open the ncmpcpp player with `Super + m` or open a terminal and type **ncmpcpp**.
+Once you open ncmpcpp press the "u" key to refresh the mpd database and your songs should appear. Just press the "**2**" key.
 
 **You are done**.
 

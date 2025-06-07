@@ -14,7 +14,7 @@ You should know that only the first time you run my configuration, the function 
 
 And it's a big and consumer world, we all have different hardware, so it could fail to get this data correctly.
 
-To verify that the values ​​are correct, open the file **HOME/.config/bspwm/scripts/system.ini**
+To verify that the values ​​are correct, open the file **HOME/.config/bspwm/src/config/system.ini**
 |![ShoT_2023-03-29-03-12-59_1600x900](https://user-images.githubusercontent.com/67278339/228670085-9904f74a-4ede-47e1-8978-0f73e37b68f4.png)|
 |---|
 

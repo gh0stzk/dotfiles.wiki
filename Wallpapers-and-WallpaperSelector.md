@@ -1,5 +1,7 @@
 ### WallSelect Script Overview
 
+<img width="1600" height="638" alt="wallselector" src="https://github.com/user-attachments/assets/cecd3f5d-4b52-4bbd-bf6a-64e6aab36641" />
+
 The ``WallSelect`` script provides a visual preview of selectable wallpapers located in each theme’s `walls` directory. Every one of the 18 themes contains its own wallpaper folder at:
 `~/.config/bspwm/rices/**THEME**/walls`,
 allowing each theme to include wallpapers tailored to its color scheme and aesthetic.

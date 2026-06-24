@@ -81,4 +81,5 @@
 |![Screenshot-11_10_2023-04-15-03](https://github.com/gh0stzk/dotfiles/assets/67278339/a6a01d84-e3aa-49d1-9d10-3c99313bb4b7)|![Screenshot-11_10_2023-04-15-37](https://github.com/gh0stzk/dotfiles/assets/67278339/66729112-1616-4e7f-8ab4-80ff91ff8a82)|
 
 <img width="1588" height="836" alt="z0mbi3-fox" src="https://github.com/user-attachments/assets/877774da-1d27-4e9e-bd79-b084cf0c293e" />
+<img width="1588" height="836" alt="neovim" src="https://github.com/user-attachments/assets/deff5074-3d9b-4f00-8edd-82c83b6dccf4" />
 

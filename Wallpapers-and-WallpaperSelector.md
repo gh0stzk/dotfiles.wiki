@@ -1,6 +1,6 @@
 ### WallSelect Script Overview
 
-<img width="1600" height="638" alt="wallselector" src="https://github.com/user-attachments/assets/cecd3f5d-4b52-4bbd-bf6a-64e6aab36641" />
+<img alt="wallselector" src="https://github.com/user-attachments/assets/cecd3f5d-4b52-4bbd-bf6a-64e6aab36641" />
 
 The ``WallSelect`` script provides a visual preview of selectable wallpapers located in each theme’s `walls` directory. Every one of the 18 themes contains its own wallpaper folder at:
 `~/.config/bspwm/rices/**THEME**/walls`,
@@ -11,11 +11,7 @@ What makes this tool especially convenient is its automation. The first time you
 > [!important]
 > The initial execution of the script in a theme might take 2–5 seconds, as it generates thumbnails for all wallpapers. After that, subsequent executions are instant.
 
-**Why thumbnails?**
-
-To ensure lightweight and consistent performance when rendering the selection menu. Since wallpapers can be large files (often exceeding 10MB) and come in various aspect ratios, displaying full-sized images would be inefficient and visually inconsistent.
-
-You can freely **add**, **delete**, or **rename** images within a theme’s walls directory. The script automatically reflects these changes. This is possible because alongside each thumbnail, an `.md5` checksum file is created and used for cache validation. If the image changes (even if it keeps the same filename), the script detects it via the checksum and regenerates the corresponding thumbnail to keep the preview up to date.
+You can freely **add**, **delete**, or **rename** images within a theme’s walls directory. The script automatically reflects these changes.
 
 **In summary:**
 To update the wallpapers for a specific theme, simply modify the contents of:
@@ -26,12 +22,12 @@ Changes will be detected and applied automatically.
 
 You can choose one of the 5 options that exist to set your wallpaper.
 
-- **Theme:** Will load a random image from the `~/.config/bspwm/rices/**THEME**/walls` directory.
+- **Random:** Will load a random image from the `~/.config/bspwm/rices/**THEME**/walls` directory.
 There you can add or delete the images you want as you wish.
 
 - **CustomDir:** Same as the Theme option but you can choose the directory from which the image will be loaded at random.
 
-- **CustomImage:** You can select an image and it will not change even if you restart, whenever you return to that theme, that image will prevail.
+- **Default:** You can select an image and it will not change even if you restart, whenever you return to that theme, that image will prevail.
 
 - **AnimatedWall:** You can choose a video or gif to set as wallpaper. There are only three file types that you can select for this action (mp4, mkv, gif)
 
@@ -45,7 +41,7 @@ The wallpapers are in webp format because I don't want the repository to be too 
 
 There are 2 ways to do it.
 
-Manually by editing the file `~/.config/bspwm/rices/theme you are in/theme-config.bash` change the ENGINE variable for one of the 5 options, and if necessary, write the path to the desired directory or image in the respective variables.
+Manually by editing the file `~/.config/bspwm/rices/**RICE**/theme-config.bash` change the ENGINE variable for one of the 5 options, and if necessary, write the path to the desired directory or image in the respective variables.
 
 ![Shot-2024-12-12-081333](https://github.com/user-attachments/assets/6fbebe77-fc05-4347-afee-f8ac9cb7393b)
 

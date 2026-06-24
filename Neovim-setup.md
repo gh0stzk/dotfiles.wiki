@@ -15,10 +15,9 @@ I try to make a simple but powerful neovim configuration, of course if you are a
 - Indent guides [Snacks-indent](https://github.com/folke/snacks.nvim/blob/main/docs/indent.md)
 - Dashboard [Snacks-dashboard](https://github.com/folke/snacks.nvim/blob/main/docs/dashboard.md)
 - WhichKey [which-key.nvim](https://github.com/folke/which-key.nvim)
-- Tokyio-Night theme (The colors adapt to different rices.)
+- Mini.Base16 (The colors adapt to different rices.)
 
-Lazy is used to manage plugins and of course the configuration is in lua. Loading time is **Startuptime: 39.62ms**.
+My setup uses Neovim's native plugin manager, vim.pack.
+It's a native, clean-from-scratch configuration taking advantage of Neovim 0.12.x.
 
-It is not my intention to add many languages to the LSP, by default those used in dotfiles, bash, lua, css, python are configured.
-
-But of course you can add more and in case you don't know how, here is the YouTube link where I took the configuration from, the guy is a machine its name is "Typecraft" and you will surely learn something new. [TypeCraft From 0 to IDE in neovim](https://www.youtube.com/watch?v=zHTeCSVAFNY&list=PLsz00TDipIffreIaUNk64KxTIkQaGguqn) The one you want is episode 3.
+My intention isn't to add hundreds of plugins and support for many languages. It's simply an excellent starting point. If you're a more advanced user, you can always add support for more languages.
